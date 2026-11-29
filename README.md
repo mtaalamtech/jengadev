@@ -15,15 +15,19 @@
 
 ## Why JengaDev
 
-JengaDev gives you both for free, out of the box:
+Everything a PHP project needs locally, free for any use, on Windows **and** Linux:
 
-| Feature | JengaDev |
-|---|---|
-| Local HTTPS | **Automatic (Caddy)** |
-| Mail catcher | **Built in (Mailpit)** |
-| Databases | MySQL/MariaDB + PostgreSQL + SQLite |
-| Control surface | Browser dashboard |
-| Platforms | Windows, Linux |
+| | **JengaDev** | Laragon 7 | Laravel Herd (Windows) | XAMPP |
+|---|---|---|---|---|
+| Price | **Free for any use** | Free for non-commercial use; paid licence for commercial use | Free; databases and mail need Herd Pro (paid) | Free |
+| Source | **Open source (MIT)** | Closed source | Closed source | Open source |
+| Platforms | **Windows & Linux** | Windows | Windows & macOS | Windows, macOS & Linux |
+| Local HTTPS | **Automatic for every site, certificate trusted for you** | One click per site; trust the certificate yourself | Per site | Manual setup |
+| Mail catcher | **Mailpit built in** | Mailpit bundled | Herd Pro (paid) | Not bundled |
+| PostgreSQL | **Built in** | Add-on | Herd Pro (paid) | Not bundled |
+| Manage it from | **A browser dashboard, including on headless Linux servers** | Desktop app | Desktop app | Desktop control panel |
+
+<sub>Based on each project's own website and documentation as of November 2026. If something here is out of date, please [open an issue](https://github.com/mtaalamtech/jengadev/issues) and we'll fix it.</sub>
 
 ## Features
 
@@ -31,7 +35,8 @@ JengaDev gives you both for free, out of the box:
 - **Multiple databases** — MySQL/MariaDB, PostgreSQL, and SQLite, each with an admin UI (phpMyAdmin/Adminer).
 - **Mailpit built in** — catch and inspect outgoing mail from every hosted site without touching a real SMTP server.
 - **Per-host PHP error logs** with automatic size-based rotation, so logs stay manageable as the number of sites grows.
-- **Switchable PHP versions** — pick from several PHP builds per project.
+- **Switchable PHP versions** — switch between PHP 8.2 and 8.3 from the dashboard; the active version serves every site.
+- **Start on launch** — tick the services you want on the Overview tab and JengaDev starts them by itself whenever it launches, including at Windows login.
 - **Composer bundled** — available on PATH as `composer` right after install (Windows) or inside the PHP containers (Linux), so dependency installs work out of the box with no separate download.
 - **Browser dashboard** — start/stop services, manage hosts, databases, and PHP config from `http://127.0.0.1:4000`, opened automatically (with an authenticated session) when you launch JengaDev.
 - **Auto-updater** — checks GitHub Releases for new versions; you approve every update explicitly.

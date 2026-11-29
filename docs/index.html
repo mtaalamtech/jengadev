@@ -31,7 +31,7 @@
   "name": "JengaDev",
   "url": "https://mtaalamtech.github.io/jengadev/",
   "downloadUrl": "https://github.com/mtaalamtech/jengadev/releases/latest",
-  "softwareVersion": "1.0.34",
+  "softwareVersion": "1.0.42",
   "operatingSystem": "Windows, Linux",
   "applicationCategory": "DeveloperApplication",
   "description": "A free, portable local development server for Windows and Linux bundling Caddy, PHP, MySQL/MariaDB, PostgreSQL, SQLite, and Mailpit with automatic local HTTPS, managed from a browser dashboard.",
@@ -150,7 +150,7 @@
     <div class="features">
       <div class="feature">
         <h3>Automatic local HTTPS</h3>
-        <p>Caddy issues and trusts local certificates for every hosted site automatically — no manual mkcert setup like Laragon needs.</p>
+        <p>Every site gets a trusted certificate automatically — nothing to switch on per site and no certificate to import by hand.</p>
       </div>
       <div class="feature">
         <h3>Mail testing built in</h3>
@@ -158,7 +158,11 @@
       </div>
       <div class="feature">
         <h3>Three databases, one tool</h3>
-        <p>MySQL/MariaDB, PostgreSQL, and SQLite, each with an admin UI (phpMyAdmin or Adminer), switchable per project.</p>
+        <p>MySQL/MariaDB, PostgreSQL, and SQLite, each with an admin UI (phpMyAdmin or Adminer).</p>
+      </div>
+      <div class="feature">
+        <h3>Starts when you do</h3>
+        <p>Tick the services you want and JengaDev starts them by itself at Windows login — no opening the dashboard to press Start.</p>
       </div>
       <div class="feature">
         <h3>Browser dashboard</h3>
@@ -180,20 +184,22 @@
   </section>
 
   <section>
-    <h2>JengaDev vs. XAMPP vs. Laragon</h2>
+    <h2 id="comparison">JengaDev vs. Laragon vs. Herd vs. XAMPP</h2>
     <div class="tablewrap">
-      <table>
-        <thead><tr><th>Feature</th><th>JengaDev</th><th>Laragon</th><th>XAMPP</th></tr></thead>
+      <table style="min-width: 720px;">
+        <thead><tr><th></th><th>JengaDev</th><th>Laragon 7</th><th>Laravel Herd (Windows)</th><th>XAMPP</th></tr></thead>
         <tbody>
-          <tr><td>Local HTTPS</td><td class="hl">Automatic (Caddy)</td><td>Manual mkcert setup</td><td>Not built in</td></tr>
-          <tr><td>Mail catcher</td><td class="hl">Built in (Mailpit)</td><td>Not bundled</td><td>Not bundled</td></tr>
-          <tr><td>Databases</td><td>MySQL/MariaDB + PostgreSQL + SQLite</td><td>MySQL/MariaDB + addons</td><td>MySQL/MariaDB</td></tr>
-          <tr><td>Control surface</td><td>Browser dashboard</td><td>Native tray app</td><td>Native control panel</td></tr>
-          <tr><td>License</td><td>Free &amp; open source (MIT)</td><td>Free, closed source</td><td>Free, open source</td></tr>
-          <tr><td>Platforms</td><td class="hl">Windows &amp; Linux</td><td>Windows</td><td>Windows / macOS / Linux</td></tr>
+          <tr><td>Price</td><td class="hl">Free for any use</td><td>Free for non-commercial use; paid licence for commercial use</td><td>Free; databases and mail need Herd Pro (paid)</td><td>Free</td></tr>
+          <tr><td>Source</td><td class="hl">Open source (MIT)</td><td>Closed source</td><td>Closed source</td><td>Open source</td></tr>
+          <tr><td>Platforms</td><td class="hl">Windows &amp; Linux</td><td>Windows</td><td>Windows &amp; macOS</td><td>Windows, macOS &amp; Linux</td></tr>
+          <tr><td>Local HTTPS</td><td class="hl">Automatic for every site, certificate trusted for you</td><td>One click per site; trust the certificate yourself</td><td>Per site</td><td>Manual setup</td></tr>
+          <tr><td>Mail catcher</td><td class="hl">Mailpit built in</td><td>Mailpit bundled</td><td>Herd Pro (paid)</td><td>Not bundled</td></tr>
+          <tr><td>PostgreSQL</td><td class="hl">Built in</td><td>Add-on</td><td>Herd Pro (paid)</td><td>Not bundled</td></tr>
+          <tr><td>Manage it from</td><td class="hl">A browser dashboard, including on headless Linux servers</td><td>Desktop app</td><td>Desktop app</td><td>Desktop control panel</td></tr>
         </tbody>
       </table>
     </div>
+    <p style="font-size:0.8rem; color:var(--muted); margin-top:10px;">Based on each project's own website and documentation as of November 2026. If something here is out of date, please <a href="https://github.com/mtaalamtech/jengadev/issues">open an issue</a> and we'll fix it.</p>
     <img class="shot" src="dashboard-overview.png" alt="JengaDev browser dashboard showing Caddy, PHP, and Mailpit running" loading="lazy">
   </section>
 
